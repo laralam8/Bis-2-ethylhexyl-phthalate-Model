@@ -5,7 +5,7 @@ title: "DEHP PBK model for aggregate exposure"
 version: 1.0.0
 doi: 10.5281/zenodo.25287688
 date-released: 2026-12-16
-license: CC-BY-4.0
+license: GPL-2.0-only
 url: "https://github.com/laralam8/Bis-2-ethylhexyl-phthalate-Model/tree/v1.0.0"
 repository-code: "https://github.com/laralam8/Bis-2-ethylhexyl-phthalate-Model"
 authors:
