@@ -26,4 +26,4 @@ We encourage contribution to the Open Systems Pharmacology community. Before get
 The model code is distributed under the [GPLv2 License](https://github.com/Open-Systems-Pharmacology/Suite/blob/develop/LICENSE).
 
 ## References
-[1] Lamon L, Lesage R, Lautz L, Fragki S, Moreau M, Schaller S, Siccardi M, Zare-Jeddi M. Leveraging PBK Models and Human Biomonitoring Data in Aggregate Exposure: A Case Study of repeated DEHP Exposure. *In preparation.*
+[1] Lamon L, Lesage R, Lautz L, Fragki S, Moreau M, Schaller S, Siccardi M, Zare-Jeddi M. Leveraging PBK Models and Human Biomonitoring Data in Aggregate Exposure: A Case Study of repeated DEHP Exposure. *Regulatory Toxicology and Pharmacology, in press.*
