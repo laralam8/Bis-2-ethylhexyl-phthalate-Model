@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 type: software
-title: "DEHP PBK model for aggregate exposure"
+title: "DEHP human PBK model for aggregate exposure"
 version: 1.0.0
 doi: 10.5281/zenodo.25287688
 date-released: 2026-12-16
